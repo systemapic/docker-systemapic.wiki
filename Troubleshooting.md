@@ -7,8 +7,7 @@ Some common, some obscure errors. Keeping a list here for future reference.
 
 
 
-#### ERROR:  could not access file "$libdir/postgis-2.2": No such file or directory
-
+#### ERROR:  could not access file "$libdir/postgis-2.2"
 ```
 qxeduqzucp=# select postgis_full_version();
 ERROR:  could not access file "$libdir/postgis-2.2": No such file or directory
