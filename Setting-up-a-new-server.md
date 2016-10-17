@@ -83,6 +83,10 @@ cd /docks/compose
 ### Gotcha's
 When running containers, this is controlled by `docker-compose` and the `.yml` files in `/docks/compose/`. The repository with the `wu` and `pile` code is actually mapped to your host computer, so that when you're running the Docker container, it's still the code in your _host_ computer that's used. This is good for coding, dev mode. So you run the containers, but you edit the code on your HOST computer. Servers will automatically restart on code-change.
 
+So for example, with the `wu` repository, the Docker container is `localhost_wu_1` (when running), based on the configuration in `/docks/compose/yml/localhost.yml` and `common.yml` files. The folder `/systemapic/dev` inside the container is mapped to your host `/docks/modules/wu` folder - it's the same folder. So when you do changes on the `/docks/modules/wu/` files on _host_, these changes are also reflected inside the container in `/systemapic/dev`. 
+
+Same with `pile`.
+
 
 ## Troubleshooting
 ### npm modules
