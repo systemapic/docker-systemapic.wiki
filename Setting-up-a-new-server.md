@@ -27,6 +27,12 @@ cd /docks/modules/wu
 git pull origin master
 # or git clone git@github.com:systemapic/wu.git /docks/modules/wu
 
+# get front-end code
+cd /docks/modules/wu
+git clone git@github.com:systemapic/systemapic.js.git public
+cd public
+git checkout master
+
 cd /docks/modules/pile
 git pull origin master
 # or git clone git@github.com:systemapic/pile.git /docks/modules/pile
