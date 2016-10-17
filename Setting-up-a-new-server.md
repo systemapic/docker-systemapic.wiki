@@ -15,10 +15,10 @@ git submodule foreach git pull origin master
 git submodule foreach checkout master
 # make sure all submodules are updated and on master branch
 
-# 3. Download default config, and put in /docks/configs/localhost folder
-git@github.com:systemapic/default-config.git configs/
-cd configs
-# make sure /localhost/ folder is there, full path should be /docks/configs/localhost/
+# 3. Download default config, and put in /docks/config/localhost folder
+git@github.com:systemapic/default-config.git config/
+cd config
+# make sure /localhost/ folder is there, full path should be /docks/config/localhost/
 
 # 4. set local ENV 
 export SYSTEMAPIC_DOMAIN=localhost
