@@ -43,3 +43,27 @@ cd /docks/compose/
 
 # 8. Make a script that repeats all these steps, and install a working localhost automatically. :)
 ```
+
+
+### When server is running, need to create the first user
+```bash
+# enter the running docker container for 'wu'
+docker exec -it localhost_wu_1 fish
+# you're now inside the running docker container
+cd scripts
+node create_user.js # read instructions
+node make_super.js # read instructions to make new user a superuser (admin)
+
+# to exit running container (without stopping it)
+exit
+
+```
+
+### Other useful Docker commands
+```bash
+docker images # see all images
+docker ps # see all running containers
+docker ps -a # see all containers
+
+
+```
