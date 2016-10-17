@@ -67,3 +67,15 @@ docker ps -a # see all containers
 
 
 ```
+
+## Troubleshooting
+### npm modules
+
+Node modules in `wu` and `pile` needs to be installed. Enter root directory of each repository, delete `node_modules` folder and `npm install`. This has to be done from _within_ the running containers, because NPM reads from ENV (which is different on host computer and inside container).
+```bash
+docker exec -it localhost_wu_1 fish # enter the container. `fish` is just a bash 
+cd /systemapic/dev/ # folder mapped to your host computers /docks/modules/wu ... or /pile
+rm -r node_modules
+npm install
+
+```
