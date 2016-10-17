@@ -32,10 +32,11 @@ git pull origin master
 # or git clone git@github.com:systemapic/pile.git /docks/modules/pile
 
 # 6. Try building Docker images
-
-cd /docks/compose/
 # create storage containers
+cd /docks/compose/
 ./create_storage_containers.sh # This will attempt to download needed images and create containers
+
+# start server
 ./restart.sh  # This will download more needed images, and start server.
 
 # 7. Start troubleshooting! :)
