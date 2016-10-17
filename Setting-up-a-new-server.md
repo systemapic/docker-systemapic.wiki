@@ -81,11 +81,13 @@ When running containers, this is controlled by `docker-compose` and the `.yml` f
 ## Troubleshooting
 ### npm modules
 
-Node modules in `wu` and `pile` needs to be installed. Enter root directory of each repository, delete `node_modules` folder and `npm install`. This has to be done from _within_ the running containers, because NPM reads from ENV (which is different on host computer and inside container).
+Node modules in `wu` and `pile` needs to be installed. Enter root directory of each repository, delete `node_modules` folder and `npm install`. This has to be done from _within_ the running containers, because NPM reads from ENV (which is different on host computer and inside container). This needs to be done on both `wu` and `pile`.
+
 ```bash
 docker exec -it localhost_wu_1 fish # enter the container. `fish` is just a bash 
+# and docker exec -it localhost_pile_1 fish
 cd /systemapic/dev/ # folder mapped to your host computers /docks/modules/wu ... or /pile
 rm -r node_modules
 npm install
-
+exit
 ```
