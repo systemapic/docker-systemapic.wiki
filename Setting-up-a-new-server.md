@@ -22,7 +22,23 @@ cd configs
 # 4. set local ENV 
 export SYSTEMAPIC_DOMAIN=localhost
 
-# 5. Try building Docker images
+# 5. get code
+cd /docks/modules/wu
+git pull origin master
+# or git clone git@github.com:systemapic/wu.git /docks/modules/wu
+
+cd /docks/modules/pile
+git pull origin master
+# or git clone git@github.com:systemapic/pile.git /docks/modules/pile
+
+# 6. Try building Docker images
+
 cd /docks/compose/
-./restart.sh 
+# create storage containers
+./create_storage_containers.sh # This will attempt to download needed images and create containers
+./restart.sh  # This will download more needed images, and start server.
+
+# 7. Start troubleshooting! :)
+
+# 8. Make a script that repeats all these steps, and install a working localhost automatically. :)
 ```
