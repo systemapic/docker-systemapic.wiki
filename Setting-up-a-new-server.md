@@ -6,6 +6,7 @@ This tutorial is for setting up a new complete Mapic server on `localhost`.
 cd /
 git clone git@github.com:systemapic/docker-systemapic.git /docks/
 cd /docks/
+cd docker-systemapic/
 
 # 2. Initialize submodules
 git submodule init
