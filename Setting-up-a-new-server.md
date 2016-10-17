@@ -65,8 +65,18 @@ docker images # see all images
 docker ps # see all running containers
 docker ps -a # see all containers
 
+# see logs of running containers
+cd /docks/compose
+./logs.sh
 
+# restart containers
+cd /docks/compose
+./restart.sh
 ```
+
+### Gotcha's
+When running containers, this is controlled by `docker-compose` and the `.yml` files in `/docks/compose/`. The repository with the `wu` and `pile` code is actually mapped to your host computer, so that when you're running the Docker container, it's still the code in your _host_ computer that's used. This is good for coding, dev mode. So you run the containers, but you edit the code on your HOST computer. Servers will automatically restart on code-change.
+
 
 ## Troubleshooting
 ### npm modules
