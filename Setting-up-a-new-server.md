@@ -15,7 +15,7 @@ git submodule foreach checkout master
 # make sure all submodules are updated and on master branch
 
 # 3. Download default config, and put in /docks/config/localhost folder
-git@github.com:systemapic/default-config.git config/
+git clone git@github.com:systemapic/default-config.git config/
 cd config
 # make sure /localhost/ folder is there, full path should be /docks/config/localhost/
 
